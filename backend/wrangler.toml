@@ -1,0 +1,11 @@
+name = "chat-backend"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# DATABASE_URL se define como secret, NO aquí:
+#   wrangler secret put DATABASE_URL
+#
+# Para desarrollo local, crea un archivo .dev.vars (ver .dev.vars.example)
+# con DATABASE_URL="postgresql://..." — wrangler dev lo carga automáticamente
+# y NO se sube al repo (está en .gitignore).
