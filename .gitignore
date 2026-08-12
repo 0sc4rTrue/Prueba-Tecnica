@@ -1,0 +1,16 @@
+# Backend
+backend/node_modules/
+backend/.wrangler/
+backend/.dev.vars
+backend/dist/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/tsconfig.tsbuildinfo
+
+# General
+*.log
+.DS_Store
